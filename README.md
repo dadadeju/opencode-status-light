@@ -1,5 +1,7 @@
 # OpenCode Status Light
 
+[English](README.md) | [简体中文](README.zh-CN.md)
+
 This repository contains the current working OpenCode LED status-light setup.
 
 It has two parts:
