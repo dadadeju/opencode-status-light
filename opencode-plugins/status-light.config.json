@@ -1,0 +1,11 @@
+{
+    "port":  "COM10",
+    "baudRate":  115200,
+    "productPatterns":  [
+                            "NodeMCU",
+                            "ESP8266",
+                            "USB-SERIAL CH340",
+                            "CH340",
+                            "CP210"
+                        ]
+}
